@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Fiona Azumah
-- 👀 I’m interested in program development and software engineering
+- 👀 I’m interested in product design
 - 🌱 I’m a CompSci Graduate from Syracuse University
 - 📫 How to reach me : via email @ fionaazumah1@gmail.com
 - 😄 Pronouns: She/Her
